@@ -4,6 +4,15 @@ Events organized by the [Gothenburg Bioinformatics Network, Sweden](https://www.
 <details>
   <summary>2026</summary>
 
+       Annual GOTBIN workshop | 10th December
+       Daniel Bojar, Assoc Prof at GU
+       Biel Garcias, PostDoc at GU
+       Otoniel Maya, e-commons Chalmers
+       Lotta Eriksson, PhD student at Chalmers
+       Tagore Sanketh, PhD student at GU
+       Alice Hector, PhD student at GU
+       Sina Majidian, DDLS fellow at Chalmers
+       https://docs.google.com/presentation/d/1ekKpc_Gu9Z8TU52sbMo5G2Ujap60e9NVDzFWXaZMuD8/edit?slide=id.p#slide=id.p
 
 </details>
 
